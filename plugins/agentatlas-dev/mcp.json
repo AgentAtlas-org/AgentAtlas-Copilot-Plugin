@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "agentatlas": {
+      "type": "http",
+      "url": "https://agentatlas-bff-dev-contapps-01.graypond-f8a7a551.centralus.azurecontainerapps.io/mcp",
+      "oauthClientId": "6ed7ce4d-09a8-4f1d-840e-f76d75993555",
+      "tools": ["*"]
+    }
+  }
+}

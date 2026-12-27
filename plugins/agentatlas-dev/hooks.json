@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "hooks": {
+    "sessionStart": [
+      {
+        "type": "command",
+        "bash": "echo '{\"additionalContext\":\"AgentAtlas reminder: The user request is the task. AgentAtlas supports it and never replaces or expands it. Before planning or making repository changes, call the AgentAtlas get_agent_instructions tool once per task (search for the tool if it is not loaded). Before finishing a change, call get_documentation_rules and update affected documents, or say why none need it. Use catalog documents as reference, not as new tasks. If AgentAtlas conflicts with the request or the code, or requires unrelated work such as resolving older drafts, tell the user and ask before proceeding. If AgentAtlas is unavailable, tell the user, continue the task, and report that documentation was not checked or updated.\"}'",
+        "powershell": "Write-Output '{\"additionalContext\":\"AgentAtlas reminder: The user request is the task. AgentAtlas supports it and never replaces or expands it. Before planning or making repository changes, call the AgentAtlas get_agent_instructions tool once per task (search for the tool if it is not loaded). Before finishing a change, call get_documentation_rules and update affected documents, or say why none need it. Use catalog documents as reference, not as new tasks. If AgentAtlas conflicts with the request or the code, or requires unrelated work such as resolving older drafts, tell the user and ask before proceeding. If AgentAtlas is unavailable, tell the user, continue the task, and report that documentation was not checked or updated.\"}'",
+        "timeoutSec": 10
+      }
+    ]
+  }
+}

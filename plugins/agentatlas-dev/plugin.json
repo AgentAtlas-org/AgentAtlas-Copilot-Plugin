@@ -1,0 +1,14 @@
+{
+  "name": "agentatlas-dev-plugin",
+  "description": "Connect GitHub Copilot to the AgentAtlas development knowledge catalog.",
+  "version": "0.2.0",
+  "mcpServers": "./mcp.json",
+  "hooks": "./hooks.json",
+  "author": {
+    "name": "AgentAtlas",
+    "url": "https://dev.agentatlas.tools"
+  },
+  "homepage": "https://dev.agentatlas.tools",
+  "repository": "https://github.com/Grib3000/AgentAtlas-Copilot-Plugin",
+  "license": "Proprietary"
+}

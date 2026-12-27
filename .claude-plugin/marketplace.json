@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "agentatlas",
+  "description": "Copilot integrations for AgentAtlas.",
+  "owner": {
+    "name": "AgentAtlas",
+    "url": "https://dev.agentatlas.tools"
+  },
+  "plugins": [
+    {
+      "name": "agentatlas-dev-plugin",
+      "description": "Connect GitHub Copilot to the AgentAtlas development knowledge catalog.",
+      "version": "0.2.0",
+      "source": "./plugins/agentatlas-dev"
+    }
+  ]
+}
