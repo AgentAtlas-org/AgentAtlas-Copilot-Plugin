@@ -4,6 +4,8 @@ This public repository distributes AgentAtlas Copilot plugins. It is separate
 from the private AgentAtlas application repositories so VS Code can clone the
 marketplace without prompting for GitHub credentials.
 
+Canonical repository: `AgentAtlas-org/AgentAtlas-Copilot-Plugin`.
+
 ## Development plugin
 
 `agentatlas-dev-plugin` connects Copilot to the AgentAtlas development
